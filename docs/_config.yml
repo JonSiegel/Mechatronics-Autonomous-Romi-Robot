@@ -1,0 +1,9 @@
+title: Jonathan Siegel
+description: Mechanical Engineering (Mechatronics) portfolio, Cal Poly San Luis Obispo
+markdown: kramdown
+kramdown:
+  input: GFM
+  math_engine: mathjax
+  hard_wrap: false
+exclude:
+  - README.md

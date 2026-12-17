@@ -2,7 +2,7 @@
 
 **ME 4305 – Mechatronics | Cal Poly San Luis Obispo**
 
-### 👉 [Project page: full write-up, diagrams, and demonstration video](https://jonsiegel.github.io/Mechatronics-Autonomous-Robot/me4305.html)
+### 👉 [Project page: full write-up, diagrams, and demonstration video](https://jonsiegel.github.io/Mechatronics-Autonomous-Romi-Robot/me4305.html)
 
 <p align="center"><img src="docs/assets/figures/romi_assembled.png" alt="Romi robot on the line-following track" width="360"></p>
 
@@ -10,7 +10,7 @@
 
 MicroPython firmware for a Pololu Romi robot on an STM32 NUCLEO-L476RG. From a single press of the Nucleo's blue button, Romi runs the ME 4305 term-project course fully autonomously: it follows lines, switches lines, navigates by encoder distance and IMU heading, finds a wall with its bump switches, and follows a circle. The code is organized in layers: hardware drivers, a PI wheel-speed controller with a velocity observer, and finite-state-machine tasks run by a cooperative scheduler.
 
-The [project page](https://jonsiegel.github.io/Mechatronics-Autonomous-Robot/me4305.html) explains how it all works. This README covers where the files are and how to set up and run the firmware.
+The [project page](https://jonsiegel.github.io/Mechatronics-Autonomous-Romi-Robot/me4305.html) explains how it all works. This README covers where the files are and how to set up and run the firmware.
 
 ## Where the files are
 
