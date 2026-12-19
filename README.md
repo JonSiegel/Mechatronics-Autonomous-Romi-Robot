@@ -4,7 +4,7 @@
 
 ### 👉 [Project page: full write-up, diagrams, and demonstration video](https://jonsiegel.github.io/Mechatronics-Autonomous-Romi-Robot/me4305.html)
 
-<p align="center"><img src="docs/assets/figures/romi_assembled.png" alt="Romi robot on the line-following track" width="360"></p>
+<p align="center"><img src="docs/assets/figures/romi_front.jpg" alt="Romi robot on the line-following track" width="360"></p>
 
 ## What this is
 
@@ -91,3 +91,4 @@ The serial tuning menu from the labs still works: press `h` in the terminal to p
 The course-specific moves are lists at the top of `TaskLBJ.run()`: the pivot angles (degrees, measured by the IMU) and the forward and backward distances (encoder counts). Nominal speed, line-following gain, and yaw-rate gain are set where `main.py` creates the line task. On a different course layout, these need to be measured and tuned again.
 
 **Encoder conversion note:** the motor task converts encoder counts to radians with 720 counts/rev, while the line task's dead reckoning and pivot settling check use 1440 counts/rev. Each part was tuned with its own conversion, so keep them as they are unless you retune both.
+
