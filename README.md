@@ -41,10 +41,21 @@ The [project page](https://jonsiegel.github.io/Mechatronics-Autonomous-Romi-Robo
 
 ## What you need
 
-- A Romi chassis with a NUCLEO-L476RG, two DRV8838 motor drivers, quadrature encoders, a 13-channel analog reflectance array, a BNO055 IMU, and two bump switches.
-- A MicroPython build for the Nucleo that includes `pyb` and `ulab`.
-- `cotask.py` from the course.
-- A serial terminal such as PuTTY, for startup messages and the tuning menu.
+**Hardware**
+- Pololu Romi Chassis Kit (item #3506): base plate, wheels, ball caster, and battery contacts, running on 6 AA batteries
+- Two Pololu 120:1 Mini Plastic Gearmotors HP with extended motor shaft (item #1520)
+- Pololu Romi Encoder Pair Kit, 12 CPR (item #3542)
+- Pololu Motor Driver and Power Distribution Board for Romi Chassis (item #3543), which has two DRV8838 motor drivers
+- Pololu QTR-HD-13A Reflectance Sensor Array: 13 channels, 4 mm pitch, analog output (item #4213)
+- Adafruit BNO055 9-DOF Absolute Orientation IMU Fusion Breakout (product #2472)
+- Pololu bumper switch assemblies for Romi, one left and one right
+- STM32 NUCLEO-L476RG microcontroller board, mounted on a Shoe of Brian adapter board (the course's USB adapter for the Nucleo)
+- A USB cable
+
+**Software**
+- A MicroPython build for the Nucleo that includes `pyb` and `ulab`
+- `cotask.py` from the course
+- A serial terminal such as PuTTY, for startup messages and the tuning menu
 
 ### Pin assignments (from `main.py`)
 
