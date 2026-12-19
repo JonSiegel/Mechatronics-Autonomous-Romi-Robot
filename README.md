@@ -4,7 +4,7 @@
 
 ### 👉 [Project page: full write-up, diagrams, and demonstration video](https://jonsiegel.github.io/Mechatronics-Autonomous-Romi-Robot/me4305.html)
 
-<p align="center"><img src="docs/assets/figures/romi_front.jpg" alt="Romi robot on the line-following track" width="360"></p>
+<p align="center"><img src="docs/assets/figures/romi_assembled.png" alt="Romi robot on the line-following track" width="360"></p>
 
 ## What this is
 
