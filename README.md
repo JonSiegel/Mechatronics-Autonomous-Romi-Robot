@@ -42,7 +42,7 @@ The [project page](https://jonsiegel.github.io/Mechatronics-Autonomous-Romi-Robo
 ## What you need
 
 **Hardware**
-- Pololu Romi Chassis Kit (item #3506): base plate, wheels, ball caster, and battery contacts, running on 6 AA batteries
+- Pololu Romi Chassis Kit: base plate, wheels, ball caster, and battery contacts, running on 6 AA batteries
 - Two Pololu 120:1 Mini Plastic Gearmotors HP with extended motor shaft (item #1520)
 - Pololu Romi Encoder Pair Kit, 12 CPR (item #3542)
 - Pololu Motor Driver and Power Distribution Board for Romi Chassis (item #3543), which has two DRV8838 motor drivers
